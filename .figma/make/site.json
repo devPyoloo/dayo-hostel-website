@@ -1,0 +1,10 @@
+{
+  "description": "Explore DAYO Hostel’s rooms, Filipino menu, Tagaytay itineraries, booking details, and hospitality operations in one guest-friendly project showcase.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
